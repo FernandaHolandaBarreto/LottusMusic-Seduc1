@@ -323,7 +323,7 @@ footer{
 .footer-navigation-content{
     display: flex;
     flex-direction: column;
-    gap:20px;
+    gap: 20px;
 }
 
 .footer-navigation-itens{
@@ -334,15 +334,27 @@ footer{
 .footer-navigation-content{
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 20px;   
 }
 
 .footer-navigation-content p{
-     color: var(--color-light);
+    color: var(--color-light);
     font-family: var(--font-body);
     font-size: var(--font-size-body);
-    font-weight: 215;
+    width: 212px;
 }
 
+.social-content{
+    display: flex;
+    gap: 10px;
+}
 
+.social-content img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: var(--color-primary);
+    padding: 5px;
+}
 
